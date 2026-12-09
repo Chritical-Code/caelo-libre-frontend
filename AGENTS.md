@@ -1,14 +1,18 @@
 # Project guidance
 
-## Styling
+## Frontend
 
-- Use CSS Modules for component-specific styles.
-- Use CSS custom properties for shared design tokens such as colors, spacing, and typography.
-- Keep global CSS limited to resets, fonts, and app-wide styles.
-- Do not add a styling framework or dependency without discussing it first.
+- React 19 application built with TypeScript and Vite; manage packages with pnpm.
+- Keep application code in `src/`.
+- Use CSS Modules for component styles, CSS custom properties for shared design tokens, and plain CSS only for app-wide styles.
 
 ## Changes
 
-- Keep changes focused and follow existing project conventions.
-- Preserve existing behavior unless a change is explicitly requested.
-- Run the relevant validation, such as `pnpm build`, when changing code.
+- Follow nearby code and keep changes focused.
+- Preserve existing behavior unless the requested change requires otherwise.
+- Do not add dependencies or styling frameworks without discussing it first.
+
+## Validation
+
+- Run `pnpm lint` for source changes.
+- Run `pnpm build` when the change affects TypeScript, imports, configuration, or production bundling.
