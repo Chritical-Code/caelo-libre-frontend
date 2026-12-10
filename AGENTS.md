@@ -1,18 +1,17 @@
+# Required Scope
+
+- Implement only what the user explicitly asks for.
+- Do not add features, styling, refactors, documentation, dependencies, or improvements that are not strictly necessary.
+- If more direction is needed, ask before making assumptions.
+
 # Project guidance
 
-## Frontend
-
-- React 19 application built with TypeScript and Vite; manage packages with pnpm.
+- Built with React 19, TypeScript, Vite, and pnpm.
 - Keep application code in `src/`.
-- Use CSS Modules for component styles, CSS custom properties for shared design tokens, and plain CSS only for app-wide styles.
-
-## Changes
-
-- Follow nearby code and keep changes focused.
-- Preserve existing behavior unless the requested change requires otherwise.
-- Do not add dependencies or styling frameworks without discussing it first.
+- Use CSS Modules for component styles, CSS custom properties for shared tokens, and plain CSS only for app-wide styles.
+- Follow existing patterns and do not introduce styling frameworks without discussing it first.
 
 ## Validation
 
 - Run `pnpm lint` for source changes.
-- Run `pnpm build` when the change affects TypeScript, imports, configuration, or production bundling.
+- Run `pnpm build` when changing TypeScript, imports, configuration, or production bundling.
