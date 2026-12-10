@@ -1,3 +1,6 @@
 To Do
 
-+make entire app
++start with a home page
+-a spinning map of globe that is also zoomable
+-able to set to realistic colors or dark mode
+-ask ai how i would do that
