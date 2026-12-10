@@ -1,8 +1,11 @@
 # Required Scope
 
-- Implement only what the user explicitly asks for.
-- Do not add features, styling, refactors, documentation, dependencies, or improvements that are not strictly necessary.
-- If more direction is needed, ask before making assumptions.
+- Implement only the work explicitly requested by the user.
+- Do not add any feature, behavior, copy, title, label, text, styling, refactor, documentation, dependency, file, or improvement unless the user explicitly requests it or it is strictly necessary to complete the requested work.
+- "Strictly necessary" is narrowly limited to work required for correctness, buildability, accessibility, or preserving existing behavior. It does not include speculative enhancements or unrelated cleanup.
+- Do not infer additional requirements from a request. Do not add extra UI, text, sections, visual changes, or examples for polish or to "complete" a design.
+- Preserve existing copy and styling unless the request explicitly requires changing it.
+- Before changing scope or making an assumption that could alter the result, ask the user for direction.
 
 # Project guidance
 
